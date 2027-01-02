@@ -1,4 +1,4 @@
-2027-01-01 12:12:33 [scrapy.middleware] INFO: Enabled downloader middlewares:
+2027-01-02 11:06:18 [scrapy.middleware] INFO: Enabled downloader middlewares:
 ['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
  'scrapy.downloadermiddlewares.uriuserinfo.UriUserInfoMiddleware',
  'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
@@ -13,48 +13,48 @@
  'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
  'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
  'scrapy.downloadermiddlewares.stats.DownloaderStats']
-2027-01-01 12:12:33 [py.warnings] WARNING: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scrapy/core/downloader/middleware.py:110: ScrapyDeprecationWarning: RandomUserAgentMiddleware.process_request() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+2027-01-02 11:06:18 [py.warnings] WARNING: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scrapy/core/downloader/middleware.py:110: ScrapyDeprecationWarning: RandomUserAgentMiddleware.process_request() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
   self._check_mw_method_spider_arg(mw.process_request)
 
-2027-01-01 12:12:33 [scrapy.middleware] INFO: Enabled spider middlewares:
+2027-01-02 11:06:18 [scrapy.middleware] INFO: Enabled spider middlewares:
 ['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
  'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
  'scrapy.spidermiddlewares.referer.RefererMiddleware',
  'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
  'scrapy.spidermiddlewares.depth.DepthMiddleware',
  'scrapy.spidermiddlewares.metacopy.MetaCopyDetectionMiddleware']
-2027-01-01 12:12:33 [scrapy.middleware] INFO: Enabled item pipelines:
+2027-01-02 11:06:18 [scrapy.middleware] INFO: Enabled item pipelines:
 ['NodeScrapy.pipelines.Pipeline']
-2027-01-01 12:12:33 [py.warnings] WARNING: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scrapy/pipelines/__init__.py:60: ScrapyDeprecationWarning: Pipeline.open_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+2027-01-02 11:06:18 [py.warnings] WARNING: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scrapy/pipelines/__init__.py:60: ScrapyDeprecationWarning: Pipeline.open_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
   self._check_mw_method_spider_arg(mw.open_spider)
 
-2027-01-01 12:12:33 [py.warnings] WARNING: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scrapy/pipelines/__init__.py:63: ScrapyDeprecationWarning: Pipeline.close_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+2027-01-02 11:06:18 [py.warnings] WARNING: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scrapy/pipelines/__init__.py:63: ScrapyDeprecationWarning: Pipeline.close_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
   self._check_mw_method_spider_arg(mw.close_spider)
 
-2027-01-01 12:12:33 [py.warnings] WARNING: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scrapy/pipelines/__init__.py:66: ScrapyDeprecationWarning: Pipeline.process_item() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+2027-01-02 11:06:18 [py.warnings] WARNING: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scrapy/pipelines/__init__.py:66: ScrapyDeprecationWarning: Pipeline.process_item() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
   self._check_mw_method_spider_arg(mw.process_item)
 
-2027-01-01 12:12:33 [scrapy.core.engine] INFO: Spider opened
-2027-01-01 12:12:33 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
-2027-01-01 12:12:33 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
-2027-01-01 12:12:33 [scrapy.extensions.remote_control] INFO: Remote control HTTP server listening on port 39271 (job 2133-c0557b98eb5d44fe8d82f2b3dcd7a42e)
-2027-01-01 12:12:33 [scrapy.core.engine] INFO: Closing spider (finished)
-2027-01-01 12:12:33 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
-{'elapsed_time_seconds': 0.002821339999997008,
+2027-01-02 11:06:18 [scrapy.core.engine] INFO: Spider opened
+2027-01-02 11:06:18 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2027-01-02 11:06:18 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2027-01-02 11:06:18 [scrapy.extensions.remote_control] INFO: Remote control HTTP server listening on port 37911 (job 2165-888456ba161c452483c491b1195305cb)
+2027-01-02 11:06:18 [scrapy.core.engine] INFO: Closing spider (finished)
+2027-01-02 11:06:18 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'elapsed_time_seconds': 0.0023312280000027386,
  'finish_reason': 'finished',
  'finish_reason_error': False,
- 'finish_time': datetime.datetime(2027, 1, 1, 12, 12, 33, 683777, tzinfo=datetime.timezone.utc),
+ 'finish_time': datetime.datetime(2027, 1, 2, 11, 6, 18, 513151, tzinfo=datetime.timezone.utc),
  'items_per_minute': None,
  'log_count/INFO': 4,
- 'memusage/max': 242503680,
- 'memusage/startup': 242503680,
+ 'memusage/max': 242610176,
+ 'memusage/startup': 242610176,
  'responses_per_minute': None,
- 'start_time': datetime.datetime(2027, 1, 1, 12, 12, 33, 680954, tzinfo=datetime.timezone.utc)}
-2027-01-01 12:12:33 [scrapy.core.engine] INFO: Spider closed (finished)
-2027-01-01 12:12:43 [scrapy.addons] INFO: Enabled addons:
+ 'start_time': datetime.datetime(2027, 1, 2, 11, 6, 18, 510817, tzinfo=datetime.timezone.utc)}
+2027-01-02 11:06:18 [scrapy.core.engine] INFO: Spider closed (finished)
+2027-01-02 11:06:27 [scrapy.addons] INFO: Enabled addons:
 []
-2027-01-01 12:12:43 [scrapy.utils.log] INFO: Scrapy 2.20.0 started (bot: NodeScrapy)
-2027-01-01 12:12:43 [scrapy.utils.log] INFO: Versions:
+2027-01-02 11:06:27 [scrapy.utils.log] INFO: Scrapy 2.20.0 started (bot: NodeScrapy)
+2027-01-02 11:06:27 [scrapy.utils.log] INFO: Versions:
 {'lxml': '6.2.1',
  'libxml2': '2.14.6',
  'cssselect': '1.6.0',
@@ -65,8 +65,8 @@
  'pyOpenSSL': '26.5.1 (OpenSSL 4.1.1 1 Dec 2026)',
  'cryptography': '51.0.1',
  'Platform': 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.39'}
-2027-01-01 12:12:43 [scrapy.extensions.telnet] INFO: Telnet Password: c0344e94cea599d2
-2027-01-01 12:12:43 [scrapy.middleware] INFO: Enabled extensions:
+2027-01-02 11:06:27 [scrapy.extensions.telnet] INFO: Telnet Password: 6ed7d7c84cab4d02
+2027-01-02 11:06:27 [scrapy.middleware] INFO: Enabled extensions:
 ['scrapy.extensions.corestats.CoreStats',
  'scrapy.extensions.logcount.LogCount',
  'scrapy.extensions.telnet.TelnetConsole',
@@ -74,14 +74,14 @@
  'scrapy.extensions.logstats.LogStats',
  'scrapy.extensions.remote_control.RemoteControl',
  'scrapy.extensions.event_loop_lag.EventLoopLagMonitor']
-2027-01-01 12:12:43 [scrapy.crawler] INFO: Overridden settings:
+2027-01-02 11:06:27 [scrapy.crawler] INFO: Overridden settings:
 {'BOT_NAME': 'NodeScrapy',
  'FEED_EXPORT_ENCODING': 'utf-8',
  'LOG_FILE': 'scrapy.log',
  'LOG_LEVEL': 'INFO',
  'NEWSPIDER_MODULE': 'NodeScrapy.spiders',
  'SPIDER_MODULES': ['NodeScrapy.spiders']}
-2027-01-01 12:12:43 [scrapy.middleware] INFO: Enabled downloader middlewares:
+2027-01-02 11:06:28 [scrapy.middleware] INFO: Enabled downloader middlewares:
 ['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
  'scrapy.downloadermiddlewares.uriuserinfo.UriUserInfoMiddleware',
  'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
@@ -96,41 +96,41 @@
  'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
  'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
  'scrapy.downloadermiddlewares.stats.DownloaderStats']
-2027-01-01 12:12:43 [py.warnings] WARNING: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scrapy/core/downloader/middleware.py:110: ScrapyDeprecationWarning: RandomUserAgentMiddleware.process_request() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+2027-01-02 11:06:28 [py.warnings] WARNING: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scrapy/core/downloader/middleware.py:110: ScrapyDeprecationWarning: RandomUserAgentMiddleware.process_request() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
   self._check_mw_method_spider_arg(mw.process_request)
 
-2027-01-01 12:12:43 [scrapy.middleware] INFO: Enabled spider middlewares:
+2027-01-02 11:06:28 [scrapy.middleware] INFO: Enabled spider middlewares:
 ['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
  'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
  'scrapy.spidermiddlewares.referer.RefererMiddleware',
  'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
  'scrapy.spidermiddlewares.depth.DepthMiddleware',
  'scrapy.spidermiddlewares.metacopy.MetaCopyDetectionMiddleware']
-2027-01-01 12:12:43 [scrapy.middleware] INFO: Enabled item pipelines:
+2027-01-02 11:06:28 [scrapy.middleware] INFO: Enabled item pipelines:
 ['NodeScrapy.pipelines.Pipeline']
-2027-01-01 12:12:43 [py.warnings] WARNING: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scrapy/pipelines/__init__.py:60: ScrapyDeprecationWarning: Pipeline.open_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+2027-01-02 11:06:28 [py.warnings] WARNING: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scrapy/pipelines/__init__.py:60: ScrapyDeprecationWarning: Pipeline.open_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
   self._check_mw_method_spider_arg(mw.open_spider)
 
-2027-01-01 12:12:43 [py.warnings] WARNING: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scrapy/pipelines/__init__.py:63: ScrapyDeprecationWarning: Pipeline.close_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+2027-01-02 11:06:28 [py.warnings] WARNING: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scrapy/pipelines/__init__.py:63: ScrapyDeprecationWarning: Pipeline.close_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
   self._check_mw_method_spider_arg(mw.close_spider)
 
-2027-01-01 12:12:43 [py.warnings] WARNING: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scrapy/pipelines/__init__.py:66: ScrapyDeprecationWarning: Pipeline.process_item() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+2027-01-02 11:06:28 [py.warnings] WARNING: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scrapy/pipelines/__init__.py:66: ScrapyDeprecationWarning: Pipeline.process_item() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
   self._check_mw_method_spider_arg(mw.process_item)
 
-2027-01-01 12:12:43 [scrapy.core.engine] INFO: Spider opened
-2027-01-01 12:12:43 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
-2027-01-01 12:12:43 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
-2027-01-01 12:12:43 [scrapy.extensions.remote_control] INFO: Remote control HTTP server listening on port 46341 (job 2145-02e16ba6329f4685b6c26683b99726f9)
-2027-01-01 12:12:43 [scrapy.core.engine] INFO: Closing spider (finished)
-2027-01-01 12:12:43 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
-{'elapsed_time_seconds': 0.09375460000001112,
+2027-01-02 11:06:28 [scrapy.core.engine] INFO: Spider opened
+2027-01-02 11:06:28 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2027-01-02 11:06:28 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2027-01-02 11:06:28 [scrapy.extensions.remote_control] INFO: Remote control HTTP server listening on port 41977 (job 2178-4a2279a0276b4c3382a52153d2fc553b)
+2027-01-02 11:06:28 [scrapy.core.engine] INFO: Closing spider (finished)
+2027-01-02 11:06:28 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'elapsed_time_seconds': 0.08190158600001496,
  'finish_reason': 'finished',
  'finish_reason_error': False,
- 'finish_time': datetime.datetime(2027, 1, 1, 12, 12, 43, 981303, tzinfo=datetime.timezone.utc),
+ 'finish_time': datetime.datetime(2027, 1, 2, 11, 6, 28, 120218, tzinfo=datetime.timezone.utc),
  'items_per_minute': None,
  'log_count/INFO': 4,
- 'memusage/max': 243630080,
- 'memusage/startup': 243630080,
+ 'memusage/max': 243892224,
+ 'memusage/startup': 243892224,
  'responses_per_minute': None,
- 'start_time': datetime.datetime(2027, 1, 1, 12, 12, 43, 887549, tzinfo=datetime.timezone.utc)}
-2027-01-01 12:12:43 [scrapy.core.engine] INFO: Spider closed (finished)
+ 'start_time': datetime.datetime(2027, 1, 2, 11, 6, 28, 38315, tzinfo=datetime.timezone.utc)}
+2027-01-02 11:06:28 [scrapy.core.engine] INFO: Spider closed (finished)
